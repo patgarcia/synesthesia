@@ -13,21 +13,26 @@ The repository can be found at https://github.com/patgarcia/synesthesia
 
 ## API
 The Metropolitan Art Museum API https://metmuseum.github.io/
-## Techonologies used
-* Node JS
-* React JS
-* HTML5 / CSS3
+## How a color sounds
+* Hue picks the note, lightness picks the octave, and intensity sets how loud and bright it is. Grays barely whisper
+* "In tune" keeps to a pentatonic scale. "Every hue" gives each shade its own pitch
+* "Play it" sweeps across the painting and picks out what stands out. "Unmix it" sorts the painting by note
+* Bring your own picture, or use your camera. Neither ever leaves the page
 
-## Installation
-From inside the repository run:
+## Technologies used
+* React and Vite
+* WebGL 2 (the painting is about 21,000 tiles) and Web Audio, with no libraries for either
 
-```npm
-npm -install
+## Run it
 ```
+npm install
+npm start
+npm run build
+```
+The site is the `build` folder. It can be served from anywhere, with no rewrite rules.
 
-## CORS Proxy requirement
-This app expects a ```REACT_APP_PROXY``` variable declared in your environment. Its value should be the address of a CORS proxy server we'll use to request some resources from the API. This server forwards our resource request to the API and serves the reponse back to our app with ```Access-Control-Allow-Origin``` added to its HTTP headers. In the live site we're using a Heroku app spined up with [this recipe](https://stackoverflow.com/a/43881141/5727431).
+## Images and CORS
+The Met's newer image host allows pages to read its pixels, so images load directly. If one fails, the app tries the proxy in `REACT_APP_PROXY`, when that's set in `.env`.
 
-## Live Site
-The site is hosted in a free tier of Heroku, so please be patient on loading. If you get ```Application error``` please reload. 
-https://synthesthesia.herokuapp.com/
+## Live site
+https://synesthesia.patricio.work/
