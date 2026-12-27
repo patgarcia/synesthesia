@@ -35,4 +35,4 @@ The site is the `build` folder. It can be served from anywhere, with no rewrite 
 The Met's newer image host allows pages to read its pixels, so images load directly. If one fails, the app tries the proxy in `REACT_APP_PROXY`, when that's set in `.env`.
 
 ## Live site
-https://synesthesia.patricio.work/
+https://patricio.work/synesthesia/
