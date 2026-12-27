@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <script>
+      // Links to the first version (/s/123, /d/asian-art, /art-object/123) still work
+      (function () {
+        var m = location.pathname.match(/^(.*?)\/((?:s|d|art-object)\/[\w-]+)\/?$/);
+        if (m) location.replace(m[1] + "/#/" + m[2]);
+      })();
+    </script>
+    <link rel="icon" href="./favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Synesthesia | Patricio Garcia</title>
+    <meta name="description" content="Hear what a painting sounds like. Move over a masterpiece from the Met and every color plays its note." />
+    <meta name="theme-color" content="#101a22" />
+    <meta property="og:title" content="Synesthesia" />
+    <meta property="og:description" content="Hear what a painting sounds like." />
+    <meta property="og:image" content="https://patricio.work/synesthesia/preview.jpg" />
+    <meta property="og:url" content="https://patricio.work/synesthesia/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Schibsted+Grotesk:wght@400..900&display=swap" />
+    <script type="module" crossorigin src="./assets/index-BouKCWKi.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C2RGwW6L.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
